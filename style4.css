@@ -1,0 +1,46 @@
+body{
+    height: 200vh;
+}
+
+div{
+    height: 200px;
+    border: 3x solid black;
+}
+
+/*.red{
+    background-color: red;
+    position: relative;
+    top: 10px;
+    bottom: 10px;
+}
+
+.red{
+    background-color: red;
+    position:absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}*/
+
+/*.red{
+    background-color: red;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-sizing: border-box;
+}*/
+
+.red{
+    background-color: red;
+    position: sticky;
+    top: 100%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.child{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+}
